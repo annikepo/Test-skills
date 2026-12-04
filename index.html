@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhromaon — Safe Travel Anywhere</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+
+  <!-- Normalize -->
+  <link rel="stylesheet" href="styles/normalize.css">
+
+  <!-- Google Fonts: Aleo & Josefin Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Aleo:wght@400;700&family=Josefin+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Compiled Sass -->
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+  <!-- Header & Hero -->
+  <header class="hero">
+    <div class="container hero__content">
+      <h1 class="hero__title">Bhromaon</h1>
+      <p class="hero__subtitle">Safe Travel Anywhere</p>
+
+      <form class="search-form" action="#" method="get">
+        <label class="visually-hidden" for="destination">Search Your Travel Destination</label>
+        <input
+          class="search-form__input"
+          type="text"
+          id="destination"
+          name="destination"
+          placeholder="Search Your Travel Destination"
+          minlength="2"
+          required
+        >
+        <button class="search-form__btn btn" type="submit">
+          <span>Search</span>
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+      </form>
+
+      <a class="hero__scroll" href="#why-choose-us">
+        <span>Scroll Down</span>
+        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+      </a>
+    </div>
+
+    <nav class="navbar" aria-label="Main Navigation">
+      <div class="container navbar__inner">
+        <a class="navbar__logo" href="#">Bhromaon</a>
+        <ul class="navbar__menu">
+          <li><a href="#why-choose-us">Who We Are</a></li>
+          <li><a href="#how-it-works">What We Do</a></li>
+          <li><a href="#destinations">Travel With Us</a></li>
+          <li><a href="#footer">Contact Us</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Section 1: Why Choose Us -->
+    <section class="why-us" id="why-choose-us">
+      <div class="container why-us__grid">
+        <div class="why-us__text">
+          <h2>Why Choose Us</h2>
+          <p>Tion and dislike men who are so beguiled and demoralized by desire by the charms of pleasure of the moment, so blinded by desire, that they cannot foresee.</p>
+          <p>Dislike men who are so beguiled and demoralized by the charms of pleasure of the moment, so blinded by desire, that.</p>
+          <a class="btn btn--primary" href="#destinations">Explore Places</a>
+        </div>
+
+        <div class="why-us__images">
+          <img class="why-us__img why-us__img--top" src="assets/images/why-us-1.jpg" alt="Lakeside cabin surrounded by green mountains">
+          <img class="why-us__img why-us__img--bottom" src="assets/images/why-us-2.jpg" alt="Hiker standing on a mountain ridge overlooking peaks">
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: How It Works -->
+    <section class="how-it-works" id="how-it-works">
+      <div class="container">
+        <h2 class="visually-hidden">How It Works</h2>
+        <ul class="steps-list">
+          <li class="steps-list__item">
+            <i class="fa-solid fa-magnifying-glass steps-list__icon steps-list__icon--blue" aria-hidden="true"></i>
+            <h3>Search Places</h3>
+          </li>
+          <li class="steps-list__item">
+            <i class="fa-regular fa-circle-check steps-list__icon steps-list__icon--red" aria-hidden="true"></i>
+            <h3>Select Places</h3>
+          </li>
+          <li class="steps-list__item">
+            <i class="fa-regular fa-thumbs-up steps-list__icon steps-list__icon--cyan" aria-hidden="true"></i>
+            <h3>Book &amp; Enjoy</h3>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Section 3 & 4: Destinations (Spain) -->
+    <div id="destinations">
+      <section class="destination destination--left">
+        <div class="container">
+          <article class="destination-card">
+            <span class="destination-card__country">Spain</span>
+            <h2 class="destination-card__title">Grand Spain Madrid</h2>
+            <p class="destination-card__desc">But I must explain to you how all this mistaken idea of account to denouncing pleasure and praising pain was account born and I account will give you a complete account of the system.</p>
+            <a class="btn btn--primary" href="#footer">Book Now</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="destination destination--right">
+        <div class="container destination__container--right">
+          <article class="destination-card">
+            <span class="destination-card__country">Spain</span>
+            <h2 class="destination-card__title">Grand Spain Madrid</h2>
+            <p class="destination-card__desc">But I must explain to you how all this mistaken idea of account to denouncing pleasure and praising pain was account born and I account will give you a complete account of the system.</p>
+            <a class="btn btn--primary" href="#footer">Book Now</a>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <!-- Section 5: Testimonial -->
+    <section class="testimonial">
+      <div class="container">
+        <h2 class="testimonial__heading">What Our Tourist Say</h2>
+        <div class="testimonial__card">
+          <img class="testimonial__photo" src="assets/images/tourist.jpg" alt="Sam Sumon standing on a rocky mountain viewpoint">
+          <blockquote class="testimonial__quote">
+            <cite class="testimonial__author">Sam Sumon</cite>
+            <p><i class="fa-solid fa-quote-left" aria-hidden="true"></i> But I must explain to you how all this mistaken idea of account to denouncinpleasure and praising pain. But i must explain to you how all this mistaken idea of account to nai denouncing pleaseure and praising pain was account born and i account will give you a compleate account of the system was account born and i account will give you a nai the complete acoount of system.</p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container footer__inner">
+      <a class="footer__logo" href="#">Bhromaon</a>
+      <p class="footer__tagline">Safe Travel Anywhere</p>
+      <ul class="social-list">
+        <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+        <li><a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></a></li>
+        <li><a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a></li>
+        <li><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
+        <li><a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest" aria-hidden="true"></i></a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,363 @@
+@use 'variables' as *;
+
+/* 1. Header & Hero */
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+    url('../assets/images/hero-bg.jpg') center / cover no-repeat;
+
+  &__content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding-top: 80px;
+    padding-bottom: 40px;
+  }
+
+  &__title {
+    font-family: $font-primary;
+    font-weight: 700;
+    font-size: clamp(32px, 5vw, 48px);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  &__subtitle {
+    font-size: clamp(16px, 2.5vw, 22px);
+    letter-spacing: 0.3em;
+    color: $color-white;
+    margin-bottom: 48px;
+  }
+
+  &__scroll {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    letter-spacing: 0.2em;
+    color: $color-white;
+
+    &:hover,
+    &:focus-visible {
+      color: $color-text-muted;
+      opacity: 0.85;
+    }
+  }
+}
+
+/* Navigation Bar */
+.navbar {
+  background-color: $color-primary;
+  padding: 24px 0;
+
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    @media (max-width: $bp-mobile) {
+      flex-direction: column;
+    }
+  }
+
+  &__logo {
+    font-family: $font-primary;
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: $color-white;
+
+    &:hover,
+    &:focus-visible {
+      color: $color-bg-dark;
+    }
+  }
+
+  &__menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 36px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    @media (max-width: $bp-small) {
+      gap: 16px;
+    }
+
+    a {
+      font-family: $font-heading;
+      font-size: 14px;
+      text-transform: uppercase;
+      color: $color-white;
+
+      &:hover,
+      &:focus-visible {
+        color: $color-bg-dark;
+      }
+    }
+  }
+}
+
+/* 2. Why Choose Us */
+.why-us {
+  padding: 110px 0;
+  background: linear-gradient(rgba(35, 35, 35, 0.88), rgba(35, 35, 35, 0.88)),
+    url('../assets/images/why-us-bg.jpg') center / cover no-repeat;
+
+  @media (max-width: $bp-mobile) {
+    padding: 60px 0;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+
+    @media (max-width: $bp-tablet) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__text {
+    h2 {
+      font-size: 36px;
+      margin-bottom: 32px;
+    }
+
+    p {
+      margin-bottom: 24px;
+      letter-spacing: 0.05em;
+    }
+
+    .btn {
+      margin-top: 16px;
+    }
+  }
+
+  &__images {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &__img {
+    width: 100%;
+    max-width: 350px;
+
+    &--top {
+      align-self: flex-start;
+    }
+
+    &--bottom {
+      align-self: flex-end;
+    }
+
+    @media (max-width: $bp-tablet) {
+      max-width: 100%;
+      align-self: stretch;
+    }
+  }
+}
+
+/* 3. How It Works */
+.how-it-works {
+  background-color: $color-bg-gray;
+  padding: 90px 0;
+
+  @media (max-width: $bp-mobile) {
+    padding: 55px 0;
+  }
+}
+
+.steps-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+
+  @media (max-width: $bp-mobile) {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    h3 {
+      font-size: clamp(24px, 3vw, 36px);
+      margin-bottom: 0;
+    }
+  }
+
+  &__icon {
+    font-size: 48px;
+
+    &--blue {
+      color: $color-primary;
+    }
+
+    &--red {
+      color: $color-icon-red;
+    }
+
+    &--cyan {
+      color: $color-icon-cyan;
+    }
+  }
+}
+
+/* 4. Destinations */
+.destination {
+  padding: 200px 0 100px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  @media (max-width: $bp-mobile) {
+    padding: 80px 0;
+  }
+
+  &--left {
+    background-image: url('../assets/images/spain-1.jpg');
+  }
+
+  &--right {
+    background-image: url('../assets/images/spain-2.jpg');
+  }
+
+  &__container--right {
+    display: flex;
+    justify-content: flex-end;
+  }
+}
+
+/* 5. Testimonial */
+.testimonial {
+  padding: 110px 0 140px;
+  background: linear-gradient(rgba(35, 35, 35, 0.9), rgba(35, 35, 35, 0.9)),
+    url('../assets/images/testimonial-bg.jpg') center / cover no-repeat;
+
+  @media (max-width: $bp-mobile) {
+    padding: 60px 0 80px;
+  }
+
+  &__heading {
+    font-size: clamp(28px, 4vw, 36px);
+    text-align: center;
+    margin-bottom: 70px;
+
+    @media (max-width: $bp-mobile) {
+      margin-bottom: 40px;
+    }
+  }
+
+  &__card {
+    display: grid;
+    grid-template-columns: 445px 1fr;
+    background-color: $color-bg-gray;
+
+    @media (max-width: $bp-tablet) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__quote {
+    margin: 0;
+    padding: 45px 50px;
+
+    @media (max-width: $bp-small) {
+      padding: 30px 20px;
+    }
+
+    p {
+      margin-bottom: 0;
+    }
+
+    .fa-quote-left {
+      color: $color-primary;
+      font-size: 20px;
+      margin-right: 8px;
+    }
+  }
+
+  &__author {
+    display: block;
+    font-style: normal;
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+}
+
+/* 6. Footer */
+.footer {
+  background-color: $color-bg-dark;
+  padding: 100px 0 50px;
+  text-align: center;
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__logo {
+    font-family: $font-primary;
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: $color-white;
+    margin-bottom: 8px;
+  }
+
+  &__tagline {
+    font-size: 16px;
+    letter-spacing: 0.1em;
+    margin-bottom: 28px;
+  }
+}
+
+.social-list {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  a {
+    font-size: 16px;
+    color: $color-white;
+
+    &:hover,
+    &:focus-visible {
+      color: $color-primary;
+    }
+  }
+}
