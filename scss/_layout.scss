@@ -7,7 +7,7 @@
   justify-content: space-between;
   min-height: 100vh;
   background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
-    url('../assets/images/hero-bg.jpg') center / cover no-repeat;
+    url('../assets/images/hero-bg.png') center / cover no-repeat;
 
   &__content {
     flex: 1;
@@ -113,8 +113,8 @@
 /* 2. Why Choose Us */
 .why-us {
   padding: 110px 0;
-  background: linear-gradient(rgba(35, 35, 35, 0.88), rgba(35, 35, 35, 0.88)),
-    url('../assets/images/why-us-bg.jpg') center / cover no-repeat;
+  background: url('../assets/images/why-us-bg.png') center / cover no-repeat;
+  // ...
 
   @media (max-width: $bp-mobile) {
     padding: 60px 0;
@@ -237,11 +237,11 @@
   }
 
   &--left {
-    background-image: url('../assets/images/spain-1.jpg');
+    background-image: url('../assets/images/spain-1.png');
   }
 
   &--right {
-    background-image: url('../assets/images/spain-2.jpg');
+    background-image: url('../assets/images/spain-2.png');
   }
 
   &__container--right {
@@ -253,8 +253,8 @@
 /* 5. Testimonial */
 .testimonial {
   padding: 110px 0 140px;
-  background: linear-gradient(rgba(35, 35, 35, 0.9), rgba(35, 35, 35, 0.9)),
-    url('../assets/images/testimonial-bg.jpg') center / cover no-repeat;
+  background: url('../assets/images/testimonial-bg.png') center / cover no-repeat;
+  // ...
 
   @media (max-width: $bp-mobile) {
     padding: 60px 0 80px;
